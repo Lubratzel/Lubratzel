@@ -1,16 +1,59 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Luca 👋</h1>
 
-<!--
-**Lubratzel/Lubratzel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Web-focused Software Developer with a strong background in <b>hardware–software integration</b>.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,html,css,python,git,vscode" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 About Me
+- 💻 Focused on **modern web development** & clean UI logic
+- 🐍 Strong in **Python** for tooling, automation & backend logic
+- 🔌 Background in **hardware–software integration**
+- 🧠 Big fan of **open source** and learning by building
+- <img src="https://img.icons8.com/color/48/norway.png" width="18" height="18" align="center" /> Learning Norwegian *(Jeg lærer norsk!)*
+
+
+---
+
+### 🚀 Tech Stack
+
+**Web Development**
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,svelte" />
+
+**Programming & Backend**
+<br>
+<img src="https://skillicons.dev/icons?i=python,nodejs" />
+
+**Tools & Environment**
+<br>
+<img src="https://skillicons.dev/icons?i=git,vscode,linux" />
+
+**Hardware & Embedded (Supporting Skills)**
+<br>
+<img src="https://skillicons.dev/icons?i=raspberrypi,arduino" />
+
+---
+
+### 🧩 What I’m Working On
+- 🖱 **Open-Source Macro Controller**  
+  A DIY project combining **Python logic & custom hardware**
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lubratzel&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+### 📬 Contact
+- 💼 LinkedIn: [LuBratzel](www.linkedin.com/in/luca-bratzel)
+- 💬 GitHub: Feel free to open an issue or discussion
+
