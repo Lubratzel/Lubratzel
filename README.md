@@ -44,6 +44,8 @@
 - 🖱 **Open-Source Macro Controller**  
   A DIY project combining **Python logic & custom hardware**
 
+  [DreamDeck](https://github.com/Lubratzel/DremdeckPro)
+
 ---
 
 ### 📊 GitHub Stats
