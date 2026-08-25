@@ -48,13 +48,6 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lubratzel&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ### 📬 Contact
 - 💼 LinkedIn: [LuBratzel](www.linkedin.com/in/luca-bratzel)
 - 💬 GitHub: Feel free to open an issue or discussion
